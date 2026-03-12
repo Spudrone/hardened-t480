@@ -10,16 +10,16 @@ To establish a secure, "Blue Team" standard Linux environment for cybersecurity 
 ├── configs/      # Hardened sshd_config and sysctl.conf
 ├── docs/         # Detailed Lynis reports and audit logs
 ├── src/          # Automation scripts (UFW/Fail2Ban)
-└── README.md     # Project overview
+└── README.md     # Project overview```
 
 ## 3. Security Architecture
-Layer,Control Implemented,Purpose
-Data at Rest,LUKS Full Disk Encryption,Protection against physical theft/unauthorized access.
-Network,UFW (Uncomplicated Firewall),"""Default Deny"" posture for all incoming traffic."
-Kernel,sysctl Hardening,Mitigation of IP spoofing and ICMP redirects.
-Auth,SSH Hardening & PAM,Disabled Root login; SHA-512 hashing (50k rounds).
-Auditing,Auditd & Acct,Granular logging of system calls and processes.
-
+| Layer | Control | Purpose |
+| :--- | :--- | :--- |
+| Data at Rest | LUKS Full Disk Encryption | Protection against physical theft/unauthorized access. |
+| Network | UFW (Uncomplicated Firewall) | """Default Deny"" posture for all incoming traffic." |
+| Kernel | sysctl Hardening | Mitigation of IP spoofing and ICMP redirects. |
+| Auth | SSH Hardening & PAM | Disabled Root login; SHA-512 hashing (50k rounds). |
+| Auditing | Auditd & Acct | Granular logging of system calls and processes. |
 ## 4. Implementation Details
 Phase 1.1: Filesystem & Kernel
 Process Privacy: Implemented hidepid=2 on /proc via /etc/fstab.
