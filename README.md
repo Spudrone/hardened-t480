@@ -10,7 +10,8 @@ To establish a secure, "Blue Team" standard Linux environment for cybersecurity 
 ├── configs/      # Hardened sshd_config and sysctl.conf
 ├── docs/         # Detailed Lynis reports and audit logs
 ├── src/          # Automation scripts (UFW/Fail2Ban)
-└── README.md     # Project overview```
+└── README.md     # Project overview
+```
 
 ## 3. Security Architecture
 | Layer | Control | Purpose |
